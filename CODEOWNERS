@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @200mpg
+/src/backend/database.py      @200mpg
+/src/backend/routers/auth.py  @200mpg
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @200mpg
